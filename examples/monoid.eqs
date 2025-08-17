@@ -1,0 +1,4 @@
+# Axioms for a monoid over binary op mul and identity e
+mul(mul(X, Y), Z) = mul(X, mul(Y, Z))
+mul(e, X) = X
+mul(X, e) = X
