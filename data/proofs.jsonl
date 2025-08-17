@@ -1,0 +1,20 @@
+{"idx":0,"status":"proved","elapsed_s":0.0010695457458496094,"formula_str":"ForAll([x, y, z], x == x)","details":"Axioms entail conjecture.","model":null}
+{"idx":1,"status":"unknown","elapsed_s":3.2382476329803467,"formula_str":"ForAll([x, y, z], x == y)","details":"Solver returned unknown.","model":null}
+{"idx":2,"status":"unknown","elapsed_s":1.6846897602081299,"formula_str":"ForAll([x, y, z], x == z)","details":"Solver returned unknown.","model":null}
+{"idx":3,"status":"unknown","elapsed_s":2.5417168140411377,"formula_str":"ForAll([x, y, z], x == e)","details":"Solver returned unknown.","model":null}
+{"idx":4,"status":"unknown","elapsed_s":13.348562002182007,"formula_str":"ForAll([x, y, z], x == inv(x))","details":"Solver returned unknown.","model":null}
+{"idx":5,"status":"unknown","elapsed_s":12.157370328903198,"formula_str":"ForAll([x, y, z], x == inv(y))","details":"Solver returned unknown.","model":null}
+{"idx":6,"status":"unknown","elapsed_s":1.593632698059082,"formula_str":"ForAll([x, y, z], x == inv(z))","details":"Solver returned unknown.","model":null}
+{"idx":7,"status":"unknown","elapsed_s":2.539407968521118,"formula_str":"ForAll([x, y, z], x == inv(e))","details":"Solver returned unknown.","model":null}
+{"idx":8,"status":"unknown","elapsed_s":1.5901460647583008,"formula_str":"ForAll([x, y, z], x == op(x, x))","details":"Solver returned unknown.","model":null}
+{"idx":9,"status":"unknown","elapsed_s":1.6375105381011963,"formula_str":"ForAll([x, y, z], x == op(x, y))","details":"Solver returned unknown.","model":null}
+{"idx":10,"status":"unknown","elapsed_s":1.624678134918213,"formula_str":"ForAll([x, y, z], x == op(x, z))","details":"Solver returned unknown.","model":null}
+{"idx":11,"status":"proved","elapsed_s":0.0042226314544677734,"formula_str":"ForAll([x, y, z], x == op(x, e))","details":"Axioms entail conjecture.","model":null}
+{"idx":12,"status":"unknown","elapsed_s":11.903793334960938,"formula_str":"ForAll([x, y, z], x == op(y, x))","details":"Solver returned unknown.","model":null}
+{"idx":13,"status":"unknown","elapsed_s":1.7895805835723877,"formula_str":"ForAll([x, y, z], x == op(y, y))","details":"Solver returned unknown.","model":null}
+{"idx":14,"status":"unknown","elapsed_s":2.485663414001465,"formula_str":"ForAll([x, y, z], x == op(y, z))","details":"Solver returned unknown.","model":null}
+{"idx":15,"status":"unknown","elapsed_s":1.644916296005249,"formula_str":"ForAll([x, y, z], x == op(y, e))","details":"Solver returned unknown.","model":null}
+{"idx":16,"status":"unknown","elapsed_s":12.280700922012329,"formula_str":"ForAll([x, y, z], x == op(z, x))","details":"Solver returned unknown.","model":null}
+{"idx":17,"status":"unknown","elapsed_s":2.5254733562469482,"formula_str":"ForAll([x, y, z], x == op(z, y))","details":"Solver returned unknown.","model":null}
+{"idx":18,"status":"unknown","elapsed_s":1.7595362663269043,"formula_str":"ForAll([x, y, z], x == op(z, z))","details":"Solver returned unknown.","model":null}
+{"idx":19,"status":"unknown","elapsed_s":1.5470430850982666,"formula_str":"ForAll([x, y, z], x == op(z, e))","details":"Solver returned unknown.","model":null}
